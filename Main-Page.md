@@ -36,7 +36,7 @@ A 2.5W Solar panel that was supplied to us by our professor. Pretty cheap and co
 
 ### Battery Charger
 
-The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey. I chose the LTC4052 because it's functional design is very similar to the TP4056 and also features overcurrent protection. Overall it seemed like a very effective battery charger. 
+The battery charger design was based off of the TP4056 Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey. I chose the LTC4052 because it's functional design is very similar to the TP4056 and also features overcurrent protection. Overall it seemed like a very effective battery charger. 
 
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
 
@@ -54,6 +54,13 @@ The voltage booster design was based off of the LTC3440 5V boost converter. The 
 
 [Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
 
+### Battery Charge Protection
+My LTC4052 IC has overcurrent protection but the LTC3440 requires protection against conditions like overvolt, undervoltage, overcharge and overcurrent. It's dangerous for a lithium battery to overcharge, over-discharge and discharge too quickly. I was recommended to use a S-8261 paired with a dual package DMG6968 to provide protection to my battery. The MOSFETs of the DMG6968 would disengage and disconnect the battery from the shared ground causing the battery to longer be connected to the boost converter.
+
+[Datasheet for S-8261](https://www.ablic.com/en/doc/datasheet/battery_protection/S8261_E.pdf)
+
+[Datasheet for DMG6968](https://www.diodes.com/assets/Datasheets/ds31758.pdf)
+
 ## Designing
 I followed the circuit designs I showcased earlier for my battery charger and voltage booster. The simple path I designed can be seen in the block diagram below:
 
@@ -63,7 +70,7 @@ However, I made a mistake with my design of the schematic. I somehow forgot to a
 
 ### Schematic of the Circuit
 
-![Power Project Schematic SS](https://user-images.githubusercontent.com/49416883/84360072-619b0600-ab7e-11ea-8334-1866cad9dab6.png)
+![Screen Shot 2020-06-11 at 2 55 56 AM](https://user-images.githubusercontent.com/49416883/84371838-1f2df500-ab8f-11ea-9ff1-d3231021247e.png)
 
 ### PCB Layout of the Circuit
 
