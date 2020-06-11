@@ -73,7 +73,7 @@ However, I made a mistake with my design of the schematic. I somehow forgot to a
 ## Assembly
 Once all my parts that were ordered by our professor arrived I was able to start building right away even though my parts from Amazon got delayed. The resistors, capacitors, inductors and ICs were picked and placed, and then baked within a soldering oven. Any through hole parts were just hand soldered after the PCB was done baking. I then soldered wires from the solar panel to the PCB and just plugged in the wireless charger. 
 
-When the parts I ordered from Amazon got delayed and when they did arrive, they didn't include the battery I needed which was a 18650 Battery that I needed. To remedy this a classmate suggested I order an Anker PowerCore 5000 Portable Charger since it would arrive in a short amount of time. I took the Anker part, removed the battery and connected to the pins on my battery holder.
+When the parts I ordered from Amazon got delayed and when they did arrive, they didn't include the battery I needed which was a 18650 Battery that I needed. To remedy this a classmate suggested I order an Anker PowerCore 5000 Portable Charger since it would arrive in a short amount of time. While the Anker was being shipped and delivered, I hand soldered my LEDs onto my PCB. Once the Anker came in I took it apart, removed the battery and connected to the pins on my battery holder.
 
 Now the assembly of the device was entirely done. 
 
@@ -82,20 +82,13 @@ Now the assembly of the device was entirely done.
 [Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
 
 ## TESTING
-After I finished assembling my board
-Solder Overflow between Vin and GND of my Battert Charger IC​
-After attempts to remove soldering test out the the rest of the ICs​
-Solar Panel Voltage = 0.5V -> Vin of Battery Charger IC reads 0.5V we're GUCCI​
-Battery Voltage = 0.995V​
-USB out= 0V​
-Testing Point 1 = 0​
-Testing Point 2 = 0 ​
-All connected to my booster, okay let's check what's powering my booster​
-Charging IC: ​
-battery pins are are 0.895V so that's good​
--> Switch reads 0.865V -> leads on​
-Booster IC = 0 on all pins​
-Booster IC is friend or there's solder bridging that I can't see​
+After I finished assembling my board I started off simply be seeing if charger worked and it did not; my LEDs for present AC and present charging were also not lit. So this meant I had to do some testing and examining. I noticed there was some solder overflow between the Vin and GND pins of my LTC4052 battery charger IC. I removed this and thankfully the LTC4052 did not fry.
+
+I checked the voltage reading of the solar panel and it read as roughly 0.5V (I was in my room at night with a head lamp so there wasn't much "sun" out). I checked the Vin pin of the LTC4052 IC and it also read roughly 0.5V so this connection worked. I read the voltage of the Anker battery and it was 0.995V and comparing it to the battery pin of the LTC4052 it was roughly around the same at 0.993V. The wireless charger still wasn't charging anything and when I read the Vout and GND of the USB it read as 0 but the charging LED came on now so the solar panel was able to charge the LTC4052 now.
+
+At this point I started to examine the test points 1 and 2 of my PCB, both which read as 0. These test points are connected to the Vin of my LTC3440 voltage booster and my USB out respectively. All of the pins of the LTC3440 read as 0 for current and voltage. I decided to see if the circuit leading up the booster was fine. I checked the voltage readings of my switch and it read 0.865V. The switch follows from the battery and the battery pin of the LTC4052 so this makes sense. However this meant my LTC3440 was not working at all. I checked all the pins and didn't see any bridging. This probably meant that my LTC3440 IC was fried or perhaps was bridging where I could not see it.
+
+To make sure my battery charger IC was working as intended I connected a wire from the pin 1 of the SPDT switch to the power input pin of the USB. Well sure enough the charger did start charging. Just really slowly. The USB power in voltage read the same as the battery which was roughly 1V. So half of this board works but it's kind of pointless without booster to make the charging efficient.
 ​
 
 ## RESULTS
