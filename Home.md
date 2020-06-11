@@ -39,9 +39,9 @@ The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC
 
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
 
-[Source for circuit design](https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger)
+[#### Source for circuit design](https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger)
 
-[Datasheet for LTC4052](https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf)
+[### Datasheet for LTC4052](https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf)
 
 ### Voltage Booster
 
@@ -49,9 +49,9 @@ The voltage booster design was based off of the LTC3440 5V boost converter. The 
 
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
-[Source for circuit design](http://www.circuitstoday.com/5v-boost-converter)
+[### Source for circuit design](http://www.circuitstoday.com/5v-boost-converter)
 
-[Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
+[### Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
 
 ## Designing
 I followed the circuit designs I showcased earlier for my battery charger and voltage booster. The simple path I designed can be seen in the block diagram below:
@@ -74,9 +74,11 @@ Once all my parts that were ordered by our professor arrived I was able to start
 
 When the parts I ordered from Amazon got delayed and when they did arrive, they didn't include the battery I needed which was a 18650 Battery that I needed. To remedy this a classmate suggested I order an Anker PowerCore 5000 Portable Charger since it would arrive in a short amount of time. I took the Anker part, removed the battery and connected to the pins on my battery holder.
 
+Now the assembly of the device was entirely done. 
+
 ![solarPanelProject](https://user-images.githubusercontent.com/49416883/84355762-02d28e00-ab78-11ea-828d-83197e9c9317.jpeg)
 
-[Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
+[### Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
 
 ## TESTING
 After I finished assembling my board
@@ -109,11 +111,11 @@ For future iterations for the project I think these considerations would improve
 * Making an enclosure to hold all the parts would keep organization neat and offer a more portable way to store the project to use outside of the lab. 
 
 New BOM:
-https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
+### https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
 
 I ordered 0805 LEDs off of Amazon because of fast shipping and low cost:
-https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
+### https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
 
 Future iterations of KICAD schematic and PCB will be added below once done .
 
-[Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
+[## Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
