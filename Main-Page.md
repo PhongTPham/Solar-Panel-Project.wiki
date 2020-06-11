@@ -64,7 +64,7 @@ My LTC4052 IC has overcurrent protection but the LTC3440 requires protection aga
 ## Designing
 I followed the circuit designs I showcased earlier for my battery charger and voltage booster. The simple path I designed can be seen in the block diagram below:
 
-![BD for Solar Panel Proj](https://user-images.githubusercontent.com/49416883/84363872-2f8ca280-ab84-11ea-90f4-2f381a409dec.png)
+![BD for Solar Panel Proj-2](https://user-images.githubusercontent.com/49416883/84372193-9a8fa680-ab8f-11ea-850e-9b39f3645208.png)
 
 However, I made a mistake with my design of the schematic. I somehow forgot to add in a second USB port to add another charging option for the device aside from the solar panel. 
 
