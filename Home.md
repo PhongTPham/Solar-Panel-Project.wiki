@@ -12,10 +12,26 @@ The main components I chose to use are:
 * a 18650 Battery Holder
 * a 18650 Battery
 * a USB port
+* Samsung 5V/2A wireless charger
 
 However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. To avoid going over the Digikey purchase limit, some parts were ordered off of Amazon instead. 
 
 ## HARDWARE
+
+### Wireless Charger
+Any charger will do, I just had this one hand and decided to use it. 
+
+![Samsung Wireless Charger](https://user-images.githubusercontent.com/49416883/84362935-da03c600-ab82-11ea-9125-677ffdd15ec1.jpg)
+
+
+[Amazon Link](https://www.amazon.com/Samsung-Certified-Charge-Wireless-Charger/dp/B085T75T3G/ref=sr_1_1_sspa?dchild=1&keywords=Samsung+wireless+charger&qid=1591863912&sr=8-1-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFBTTRIRVhGWDg4WTEmZW5jcnlwdGVkSWQ9QTAyNDYyNjYyNEJRR1JPQllIM1RRJmVuY3J5cHRlZEFkSWQ9QTAwMjY0OTMyRjhIWVFNQ0NCTU1aJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==)
+
+### Solar Panel
+A 2.5W Solar panel that was supplied to us by our professor. Pretty cheap and common as it is easily found on Amazon. Pretty much made for DIY use.
+
+![Solar Panel](https://user-images.githubusercontent.com/49416883/84362824-b17bcc00-ab82-11ea-9537-8ebd76a6fcc3.jpg)
+
+[Amazon Link](https://www.amazon.com/dp/B00CBT8A14/ref=twister_B082CLN8FM?_encoding=UTF8&psc=1)
 
 ### Battery Charger
 
@@ -23,13 +39,9 @@ The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC
 
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
 
-SOURCE: 
+[Source for circuit design](https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger)
 
-https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger
-
-Datasheet for LTC4052: 
-
-https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf
+[Datasheet for LTC4052](https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf)
 
 ### Voltage Booster
 
@@ -37,13 +49,9 @@ The voltage booster design was based off of the LTC3440 5V boost converter. The 
 
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
-SOURCE: 
+[Source for circuit design](http://www.circuitstoday.com/5v-boost-converter)
 
-http://www.circuitstoday.com/5v-boost-converter
-
-Datasheet for LTC3440: 
-
-https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf
+[Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
 
 ## Designing
 Main Components:​
