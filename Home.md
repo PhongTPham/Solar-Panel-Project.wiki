@@ -1,8 +1,36 @@
-Welcome to the Solar-Panel-Project wiki
+# Welcome to the Solar-Panel-Project wiki
 
-The intended purpose of this project was to design, create and test a Solar Powered USB charger.
+The intended purpose of this project was to design, create and test a Solar Powered USB charger. The inspiration for the design of this project came from this project:
+https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
 
+The main components I chose to use are:
+* A battery charger IC
+* A 5V booster
+* an SPDT switch to turn charging on and off
+* a 1N4007 diode to protect against reverse current
+* a 18650 Battery Holder
+* a 18650 Battery
+* a USB port
+
+However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. 
+
+# HARDWARE
+
+The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey.
+
+![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
+
+SOURCE: https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger
+
+Datasheet for 
+
+The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 was available on digkey so we were able to keep the same one. 
+![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
+
+SOURCE: http://www.circuitstoday.com/5v-boost-converter
 The parts chosen for this project can be seen from this Digikey BOM:
 https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
+# TESTING
 
 
+# RESULTS
