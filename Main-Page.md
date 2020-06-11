@@ -17,7 +17,7 @@ It is meant to be an inexpensive and simple project that could be used for perso
 
 [FUTURE CONSIDERATIONS](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#future-considerations)
 
-## INTRO
+## INTRODUCTION
 
 The inspiration for the design of this project came from this project: https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
 
