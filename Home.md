@@ -54,18 +54,12 @@ The voltage booster design was based off of the LTC3440 5V boost converter. The 
 [Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
 
 ## Designing
-Main Components:​
-Solar Panel​
-Battery Charger: Limits Maximum Current for Safety no need for diode actually​
-Booster: soft-start control, thermal shutdown and current limit. ​
-Lipo Protection: The two ICs add additional protection to conditions like overvolt, undervoltage, overcharge and overcurrent.​
-1N4007 High Voltage, High Current Rated Diode (for reverse voltage protection).​
-SPDT Switch to switch on and off if you no longer want to charger the battery​
-The steps I followed to make the circuit for my battery charger and bosoter​
- - I followed the app notes for the TP4056 Lithium Ion Battery Charger​
-- the app notes making an LTC3440 battery booster​
-- I just hooked up the lip protection accordingly​
-However I made a Smooth Brain Move (SBM): I somehow forgot to add a USB port to charge my PCB if the solar panel didn't work out
+I followed the circuit designs I showcased earlier for my battery charger and voltage booster. The simple path I designed can be seen in the block diagram below:
+
+![BD for Solar Panel Proj](https://user-images.githubusercontent.com/49416883/84363872-2f8ca280-ab84-11ea-90f4-2f381a409dec.png)
+
+I made a mistake however with my design of the schematic. I somehow forgot to add in a second USB port to add another charging option for the device aside from the solar panel. 
+
 Schematic of the Circuit
 
 ![Power Project Schematic SS](https://user-images.githubusercontent.com/49416883/84360072-619b0600-ab7e-11ea-8334-1866cad9dab6.png)
@@ -76,14 +70,13 @@ PCB Layout of the Circuit
 
 
 ## Assembly
-Parts I ordered from Amazon got delayed and when they did arrive, they didn't include the battery I needed.​
-I ordered an Anker PowerCore 5000 Portable Charger and Frakensteined it to attach to my PCB (Thank you for the suggestion Mason)​
-Difficulty testing at night
-I assembled the pieces I had in the digital lab and PCB, picked and placed them, and then baked them.​
-I hand soldered my surface mount parts and the Solar Panel to the PCB​
-My LEDs and batteries did not come until later. Soldered the LEDs and on, and got sad when the wrong batteries arrived​
-Once the ANKER charger came in, I soldered the battery to my battery holder pins
+Once all my parts that were ordered by our professor arrived I was able to start building right away even though my parts from Amazon got delayed. The resistors, capacitors, inductors and ICs were picked and placed, and then baked within a soldering oven. Any through hole parts were just hand soldered after the PCB was done baking. I then soldered wires from the solar panel to the PCB and just plugged in the wireless charger. 
+
+When the parts I ordered from Amazon got delayed and when they did arrive, they didn't include the battery I needed which was a 18650 Battery that I needed. To remedy this a classmate suggested I order an Anker PowerCore 5000 Portable Charger since it would arrive in a short amount of time. I took the Anker part, removed the battery and connected to the pins on my battery holder.
+
 ![solarPanelProject](https://user-images.githubusercontent.com/49416883/84355762-02d28e00-ab78-11ea-828d-83197e9c9317.jpeg)
+
+[Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
 
 ## TESTING
 Solder Overflow between Vin and GND of my Battert Charger IC​
