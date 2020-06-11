@@ -16,6 +16,8 @@ However, the battery charger and booster are custom made rather than using prebu
 
 # HARDWARE
 
+## Battery Charger
+
 The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey. I chose the LTC4052 because it's functional design is very similar to the TP4056 and also features overcurrent protection. Overall it seemed like a very effective battery charger. 
 
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
@@ -28,7 +30,9 @@ Datasheet for LTC4052:
 
 https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf
 
-The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 was available on digkey so we were able to keep the same one.
+## Voltage Booster
+
+The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 is a highly efficient DC to DC converter and provides up to 96% efficiency and up to 600mA of output current. Overall a very good voltage booster. The LTC3440 was available on Digkey so we were able to actually use this one.
 
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
