@@ -2,6 +2,7 @@
 
 The intended purpose of this project was to design, create and test a Solar Powered USB charger.
 The inspiration for the design of this project came from this project:
+
 https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
 
 The main components I chose to use are:
@@ -31,7 +32,7 @@ A 2.5W Solar panel that was supplied to us by our professor. Pretty cheap and co
 
 ![Solar Panel](https://user-images.githubusercontent.com/49416883/84362824-b17bcc00-ab82-11ea-9537-8ebd76a6fcc3.jpg)
 
-#### [Amazon Link](https://www.amazon.com/dp/B00CBT8A14/ref=twister_B082CLN8FM?_encoding=UTF8&psc=1)
+[Amazon Link](https://www.amazon.com/dp/B00CBT8A14/ref=twister_B082CLN8FM?_encoding=UTF8&psc=1)
 
 ### Battery Charger
 
@@ -78,7 +79,7 @@ Now the assembly of the device was entirely done.
 
 ![solarPanelProject](https://user-images.githubusercontent.com/49416883/84355762-02d28e00-ab78-11ea-828d-83197e9c9317.jpeg)
 
-[### Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
+[Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
 
 ## TESTING
 After I finished assembling my board
@@ -118,4 +119,4 @@ https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?
 
 Future iterations of KICAD schematic and PCB will be added below once done .
 
-[## Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
+## [Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
