@@ -12,7 +12,7 @@ The main components I chose to use are:
 * a 18650 Battery
 * a USB port
 
-However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. 
+However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. To avoid going over the Digikey purchase limit, some parts were ordered off of Amazon instead. 
 
 # HARDWARE
 
@@ -35,6 +35,19 @@ Datasheet for LTC3440: https://www.analog.com/media/en/technical-documentation/d
 The parts chosen for this project can be seen from this Digikey BOM:
 https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
 
+Schematic of the Circuit
+
+![Power Project Schematic SS](https://user-images.githubusercontent.com/49416883/84360072-619b0600-ab7e-11ea-8334-1866cad9dab6.png)
+
+PCB Layout of the Circuit
+
+![Power Project PCB SS](https://user-images.githubusercontent.com/49416883/84360114-75466c80-ab7e-11ea-938f-cab2077bd358.png)
+
+
+# Assembly
+
+
+
 # TESTING
 
 
@@ -46,3 +59,10 @@ The LTC3440 booster is entirely defunct and as a result any part of the circuit 
 * The 1N4007 diode is actually not needed since the LTC4052 IC feature reverse current protection
 * Add a USB port for the PCB to charge from an outside source such as a wall outlet. Extra functionality is never a bad thing.
 * Order spare parts to substitute fried ICs or defective parts. Since future iterations will be for personal use the only limit is a personal budget limit. 
+
+New BOM:
+https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
+
+I ordered 0805 LEDs off of Amazon because of prime shipping and low cost:
+https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
+
