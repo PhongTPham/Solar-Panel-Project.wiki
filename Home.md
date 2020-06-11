@@ -80,3 +80,5 @@ I ordered 0805 LEDs off of Amazon because of prime shipping and low cost:
 https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
 
 Future iterations of KICAD schematic and PCB will be added below once done .
+
+[Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
