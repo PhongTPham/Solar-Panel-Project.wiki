@@ -60,11 +60,11 @@ I followed the circuit designs I showcased earlier for my battery charger and vo
 
 I made a mistake however with my design of the schematic. I somehow forgot to add in a second USB port to add another charging option for the device aside from the solar panel. 
 
-Schematic of the Circuit
+### Schematic of the Circuit
 
 ![Power Project Schematic SS](https://user-images.githubusercontent.com/49416883/84360072-619b0600-ab7e-11ea-8334-1866cad9dab6.png)
 
-PCB Layout of the Circuit
+### PCB Layout of the Circuit
 
 ![Power Project PCB SS](https://user-images.githubusercontent.com/49416883/84360114-75466c80-ab7e-11ea-938f-cab2077bd358.png)
 
@@ -79,7 +79,7 @@ When the parts I ordered from Amazon got delayed and when they did arrive, they 
 [Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
 
 ## TESTING
-Once all PCB was assembled and my additional parts attached I started o
+After I finished assembling my board
 Solder Overflow between Vin and GND of my Battert Charger IC​
 After attempts to remove soldering test out the the rest of the ICs​
 Solar Panel Voltage = 0.5V -> Vin of Battery Charger IC reads 0.5V we're GUCCI​
@@ -98,6 +98,8 @@ Booster IC is friend or there's solder bridging that I can't see​
 ## RESULTS
 The LTC3440 booster is entirely defunct and as a result any part of the circuit that leads from the LTC3440 is dead. The LTC4052 battery charger functions as intended and can easily be wired straight to the USB to work, but then it loses out on efficiency as it is not being boosted by the LTC3440.
 
+Essentially I have half of a PCB board that works without the voltage booster which is inefficient due to the nature of solar power panels. It's either not sunny enough or the panel is partially obscured. I will probably try this again with some future improvements.
+
 ## FUTURE CONSIDERATIONS
 For future iterations for the project I think these considerations would improve the project:
 * The 1N4007 diode is actually not needed since the LTC4052 IC feature reverse current protection
@@ -109,7 +111,7 @@ For future iterations for the project I think these considerations would improve
 New BOM:
 https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
 
-I ordered 0805 LEDs off of Amazon because of prime shipping and low cost:
+I ordered 0805 LEDs off of Amazon because of fast shipping and low cost:
 https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
 
 Future iterations of KICAD schematic and PCB will be added below once done .
