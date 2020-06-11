@@ -17,6 +17,8 @@ It is meant to be an inexpensive and simple project that could be used for perso
 
 [FUTURE CONSIDERATIONS](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#future-considerations)
 
+## INTRO
+
 The inspiration for the design of this project came from this project: https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
 
 The main components I chose to use are:
@@ -29,7 +31,7 @@ The main components I chose to use are:
 * a USB port
 * Samsung 5V/2A wireless charger
 
-However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. To avoid going over the Digikey purchase limit, some parts were ordered off of Amazon instead. 
+However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. To avoid going over the Digikey purchase limit, some parts were ordered off of Amazon instead. The rest of wiki will go into the hardware, design, assembly testing, results and future considerations of this project.
 
 ## HARDWARE
 
