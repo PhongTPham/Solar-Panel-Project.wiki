@@ -58,10 +58,12 @@ PCB Layout of the Circuit
 The LTC3440 booster is entirely defunct and as a result any part of the circuit that leads from the LTC3440 is dead. The LTC4052 battery charger functions as intended and can easily be wired straight to the USB to work, but then it loses out on efficiency as it is not being boosted by the LTC3440.
 
 # FUTURE CONSIDERATIONS
-
+For future iterations for the project I think these considerations would improve the project:
 * The 1N4007 diode is actually not needed since the LTC4052 IC feature reverse current protection
 * Add a USB port for the PCB to charge from an outside source such as a wall outlet. Extra functionality is never a bad thing.
+* Adding two PCB screw terminal blocks would not be a bad idea as it removes some frustration threading wires through the PCB.
 * Order spare parts to substitute fried ICs or defective parts. Since future iterations will be for personal use the only limit is a personal budget limit. 
+* Making an enclosure to hold all the parts would keep organization neat and offer a more portable way to store the project to use outside of the lab. 
 
 New BOM:
 https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
@@ -69,3 +71,4 @@ https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
 I ordered 0805 LEDs off of Amazon because of prime shipping and low cost:
 https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
 
+Future iterations of KICAD schematic and PCB will be added below once done .
