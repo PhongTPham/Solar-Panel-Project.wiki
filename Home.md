@@ -79,6 +79,7 @@ When the parts I ordered from Amazon got delayed and when they did arrive, they 
 [Link for the Anker PowerCore 5000 Portable Charger](https://www.amazon.com/Anker-PowerCore-Ultra-Compact-High-Speed-Technology/dp/B01CU1EC6Y/ref=sxts_sxwds-bia-wc-p13n1_0?cv_ct_cx=anker+powercore+5000+portable+charger&dchild=1&keywords=anker+powercore+5000+portable+charger&pd_rd_i=B01CU1EC6Y&pd_rd_r=0c699ebb-64e8-4a88-91dc-95196d1b6378&pd_rd_w=T9qZM&pd_rd_wg=9OQdA&pf_rd_p=1da5beeb-8f71-435c-b5c5-3279a6171294&pf_rd_r=XY7D8DV7HPHF0FR05DC3&psc=1&qid=1591865128&sr=1-1-70f7c15d-07d8-466a-b325-4be35d7258cc)
 
 ## TESTING
+Once all PCB was assembled and my additional parts attached I started o
 Solder Overflow between Vin and GND of my Battert Charger IC​
 After attempts to remove soldering test out the the rest of the ICs​
 Solar Panel Voltage = 0.5V -> Vin of Battery Charger IC reads 0.5V we're GUCCI​
