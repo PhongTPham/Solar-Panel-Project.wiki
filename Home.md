@@ -21,9 +21,11 @@ The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
 
 SOURCE: 
+
 https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger
 
 Datasheet for LTC4052: 
+
 https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf
 
 The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 was available on digkey so we were able to keep the same one.
@@ -31,9 +33,11 @@ The voltage booster design was based off of the LTC3440 5V boost converter. The 
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
 SOURCE: 
+
 http://www.circuitstoday.com/5v-boost-converter
 
 Datasheet for LTC3440: 
+
 https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf
 
 # Designing
