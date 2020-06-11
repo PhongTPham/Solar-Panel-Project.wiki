@@ -5,14 +5,18 @@ It is meant to be an inexpensive and simple project that could be used for perso
 QUICK LINKS:
 
 [HARDWARE](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#hardware)
-[DESIGN]
-[ASSEMBLY]
-[TESTING]
-[RESULTS]
-[FUTURE CONSIDERATIONS]
-The inspiration for the design of this project came from this project:
 
-https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
+[DESIGN](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#design)
+
+[ASSEMBLY](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#assembly)
+
+[TESTING](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#testing)
+
+[RESULTS](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#results)
+
+[FUTURE CONSIDERATIONS](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#future-considerations)
+
+The inspiration for the design of this project came from this project: https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
 
 The main components I chose to use are:
 * A battery charger IC
