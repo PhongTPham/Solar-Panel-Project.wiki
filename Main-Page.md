@@ -4,7 +4,7 @@ The intended purpose of this project was to design, create and test a Solar Powe
 It is meant to be an inexpensive and simple project that could be used for personal use.
 QUICK LINKS:
 
-[HARDWARE]
+[HARDWARE](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#hardware)
 [DESIGN]
 [ASSEMBLY]
 [TESTING]
