@@ -24,12 +24,15 @@ SOURCE: https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circu
 
 Datasheet for 
 
-The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 was available on digkey so we were able to keep the same one. 
+The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 was available on digkey so we were able to keep the same one.
+
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
 SOURCE: http://www.circuitstoday.com/5v-boost-converter
+
 The parts chosen for this project can be seen from this Digikey BOM:
 https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
+
 # TESTING
 
 
