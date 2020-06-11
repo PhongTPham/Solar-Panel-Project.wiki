@@ -1,6 +1,15 @@
 # Welcome to the Solar-Panel-Project wiki
 
 The intended purpose of this project was to design, create and test a Solar Powered USB charger.
+It is meant to be an inexpensive and simple project that could be used for personal use.
+QUICK LINKS:
+
+[HARDWARE]
+[DESIGN]
+[ASSEMBLY]
+[TESTING]
+[RESULTS]
+[FUTURE CONSIDERATIONS]
 The inspiration for the design of this project came from this project:
 
 https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
@@ -61,7 +70,7 @@ My LTC4052 IC has overcurrent protection but the LTC3440 requires protection aga
 
 [Datasheet for DMG6968](https://www.diodes.com/assets/Datasheets/ds31758.pdf)
 
-## Designing
+## Design
 I followed the circuit designs I showcased earlier for my battery charger and voltage booster. The simple path I designed can be seen in the block diagram below:
 
 ![BD for Solar Panel Proj-2](https://user-images.githubusercontent.com/49416883/84372193-9a8fa680-ab8f-11ea-850e-9b39f3645208.png)
