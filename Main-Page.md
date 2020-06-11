@@ -2,7 +2,8 @@
 
 The intended purpose of this project was to design, create and test a Solar Powered USB charger.
 It is meant to be an inexpensive and simple project that could be used for personal use.
-QUICK LINKS:
+
+## QUICK LINKS:
 
 [HARDWARE](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#hardware)
 
