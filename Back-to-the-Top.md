@@ -1,1 +1,0 @@
-[Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
