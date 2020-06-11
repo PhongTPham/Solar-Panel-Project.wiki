@@ -16,19 +16,21 @@ However, the battery charger and booster are custom made rather than using prebu
 
 # HARDWARE
 
-The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey.
+The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey. I chose the LTC4052 because it's functional design is very similar to the TP4056 and also features overcurrent protection. Overall it seemed like a very effective battery charger. 
 
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
 
 SOURCE: https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger
 
-Datasheet for 
+Datasheet for LTC4052: https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf
 
 The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 was available on digkey so we were able to keep the same one.
 
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
 SOURCE: http://www.circuitstoday.com/5v-boost-converter
+
+Datasheet for LTC3440: https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf
 
 The parts chosen for this project can be seen from this Digikey BOM:
 https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
@@ -37,3 +39,10 @@ https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
 
 
 # RESULTS
+The LTC3440 booster is entirely defunct and as a result any part of the circuit that leads from the LTC3440 is dead. The LTC4052 battery charger functions as intended and can easily be wired straight to the USB to work, but then it loses out on efficiency as it is not being boosted by the LTC3440.
+
+# FUTURE CONSIDERATIONS
+
+* The 1N4007 diode is actually not needed since the LTC4052 IC feature reverse current protection
+* Add a USB port for the PCB to charge from an outside source such as a wall outlet. Extra functionality is never a bad thing.
+* Order spare parts to substitute fried ICs or defective parts. Since future iterations will be for personal use the only limit is a personal budget limit. 
