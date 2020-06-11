@@ -111,11 +111,9 @@ For future iterations for the project I think these considerations would improve
 * Order spare parts to substitute fried ICs or defective parts. Since future iterations will be for personal use the only limit is a personal budget limit. 
 * Making an enclosure to hold all the parts would keep organization neat and offer a more portable way to store the project to use outside of the lab. 
 
-New BOM:
-https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
+[New BOM](https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616)
 
-I ordered 0805 LEDs off of Amazon because of fast shipping and low cost:
-https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
+[I ordered 0805 LEDs off of Amazon because of fast shipping and low cost.](https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1)
 
 Future iterations of KICAD schematic and PCB will be added below once done .
 
