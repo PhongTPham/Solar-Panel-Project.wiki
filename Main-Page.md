@@ -133,4 +133,4 @@ For future iterations for the project I think these considerations would improve
 
 Future iterations of KICAD schematic and PCB will be added below once done .
 
-## [Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki#welcome-to-the-solar-panel-project-wiki)
+## [Back to the Top](https://github.com/PhongTPham/Solar-Panel-Project/wiki/Main-Page#welcome-to-the-solar-panel-project-wiki)
