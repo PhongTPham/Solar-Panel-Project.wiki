@@ -31,7 +31,7 @@ A 2.5W Solar panel that was supplied to us by our professor. Pretty cheap and co
 
 ![Solar Panel](https://user-images.githubusercontent.com/49416883/84362824-b17bcc00-ab82-11ea-9537-8ebd76a6fcc3.jpg)
 
-[Amazon Link](https://www.amazon.com/dp/B00CBT8A14/ref=twister_B082CLN8FM?_encoding=UTF8&psc=1)
+#### [Amazon Link](https://www.amazon.com/dp/B00CBT8A14/ref=twister_B082CLN8FM?_encoding=UTF8&psc=1)
 
 ### Battery Charger
 
@@ -39,9 +39,9 @@ The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC
 
 ![Circuit for TP4056](https://user-images.githubusercontent.com/49416883/84357507-9e64fe00-ab7a-11ea-8a38-a376921bb7c0.png)
 
-[#### Source for circuit design](https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger)
+[Source for circuit design](https://www.electronicshub.org/tp4056-lithium-ion-battery-charger/#Circuit_Diagram_of_TP4056_Lithium_Ion_Battery_Charger)
 
-[### Datasheet for LTC4052](https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf)
+[Datasheet for LTC4052](https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf)
 
 ### Voltage Booster
 
@@ -49,9 +49,9 @@ The voltage booster design was based off of the LTC3440 5V boost converter. The 
 
 ![Circuit for LTC3440](https://user-images.githubusercontent.com/49416883/84357430-7fff0280-ab7a-11ea-9129-4271ce384d5c.png)
 
-[### Source for circuit design](http://www.circuitstoday.com/5v-boost-converter)
+[Source for circuit design](http://www.circuitstoday.com/5v-boost-converter)
 
-[### Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
+[Datasheet for LTC3440](https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf)
 
 ## Designing
 I followed the circuit designs I showcased earlier for my battery charger and voltage booster. The simple path I designed can be seen in the block diagram below:
@@ -111,10 +111,10 @@ For future iterations for the project I think these considerations would improve
 * Making an enclosure to hold all the parts would keep organization neat and offer a more portable way to store the project to use outside of the lab. 
 
 New BOM:
-### https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
+https://www.digikey.com/BOM/Create/CreateSharedBom?bomId=8247616
 
 I ordered 0805 LEDs off of Amazon because of fast shipping and low cost:
-### https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
+https://www.amazon.com/gp/product/B01CUGA8JO/ref=ppx_yo_dt_b_asin_title_o01_s01?ie=UTF8&psc=1
 
 Future iterations of KICAD schematic and PCB will be added below once done .
 
