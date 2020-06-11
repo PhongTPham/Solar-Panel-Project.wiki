@@ -1,6 +1,7 @@
 # Welcome to the Solar-Panel-Project wiki
 
-The intended purpose of this project was to design, create and test a Solar Powered USB charger. The inspiration for the design of this project came from this project:
+The intended purpose of this project was to design, create and test a Solar Powered USB charger.
+The inspiration for the design of this project came from this project:
 https://www.instructables.com/id/DIY-Solar-Battery-Charger-1/
 
 The main components I chose to use are:
@@ -14,9 +15,9 @@ The main components I chose to use are:
 
 However, the battery charger and booster are custom made rather than using prebuilt boards. The ICs chosen for this project was somewhat limited as this was a project for a class and it was preferred to keep the parts to Digikey. To avoid going over the Digikey purchase limit, some parts were ordered off of Amazon instead. 
 
-# HARDWARE
+## HARDWARE
 
-## Battery Charger
+### Battery Charger
 
 The battery charger design was based off of the TP4056 Li-Ion Battery Charger IC. However the IC used was the LTC4052 as that was what was available on Digikey. I chose the LTC4052 because it's functional design is very similar to the TP4056 and also features overcurrent protection. Overall it seemed like a very effective battery charger. 
 
@@ -30,7 +31,7 @@ Datasheet for LTC4052:
 
 https://www.analog.com/media/en/technical-documentation/data-sheets/405242f.pdf
 
-## Voltage Booster
+### Voltage Booster
 
 The voltage booster design was based off of the LTC3440 5V boost converter. The LTC3440 is a highly efficient DC to DC converter and provides up to 96% efficiency and up to 600mA of output current. Overall a very good voltage booster. The LTC3440 was available on Digkey so we were able to actually use this one.
 
@@ -44,8 +45,19 @@ Datasheet for LTC3440:
 
 https://www.analog.com/media/en/technical-documentation/data-sheets/3440fd.pdf
 
-# Designing
-
+## Designing
+Main Components:​
+Solar Panel​
+Battery Charger: Limits Maximum Current for Safety no need for diode actually​
+Booster: soft-start control, thermal shutdown and current limit. ​
+Lipo Protection: The two ICs add additional protection to conditions like overvolt, undervoltage, overcharge and overcurrent.​
+1N4007 High Voltage, High Current Rated Diode (for reverse voltage protection).​
+SPDT Switch to switch on and off if you no longer want to charger the battery​
+The steps I followed to make the circuit for my battery charger and bosoter​
+ - I followed the app notes for the TP4056 Lithium Ion Battery Charger​
+- the app notes making an LTC3440 battery booster​
+- I just hooked up the lip protection accordingly​
+However I made a Smooth Brain Move (SBM): I somehow forgot to add a USB port to charge my PCB if the solar panel didn't work out
 Schematic of the Circuit
 
 ![Power Project Schematic SS](https://user-images.githubusercontent.com/49416883/84360072-619b0600-ab7e-11ea-8334-1866cad9dab6.png)
@@ -55,17 +67,36 @@ PCB Layout of the Circuit
 ![Power Project PCB SS](https://user-images.githubusercontent.com/49416883/84360114-75466c80-ab7e-11ea-938f-cab2077bd358.png)
 
 
-# Assembly
-
+## Assembly
+Parts I ordered from Amazon got delayed and when they did arrive, they didn't include the battery I needed.​
+I ordered an Anker PowerCore 5000 Portable Charger and Frakensteined it to attach to my PCB (Thank you for the suggestion Mason)​
+Difficulty testing at night
+I assembled the pieces I had in the digital lab and PCB, picked and placed them, and then baked them.​
+I hand soldered my surface mount parts and the Solar Panel to the PCB​
+My LEDs and batteries did not come until later. Soldered the LEDs and on, and got sad when the wrong batteries arrived​
+Once the ANKER charger came in, I soldered the battery to my battery holder pins
 ![solarPanelProject](https://user-images.githubusercontent.com/49416883/84355762-02d28e00-ab78-11ea-828d-83197e9c9317.jpeg)
 
-# TESTING
+## TESTING
+Solder Overflow between Vin and GND of my Battert Charger IC​
+After attempts to remove soldering test out the the rest of the ICs​
+Solar Panel Voltage = 0.5V -> Vin of Battery Charger IC reads 0.5V we're GUCCI​
+Battery Voltage = 0.995V​
+USB out= 0V​
+Testing Point 1 = 0​
+Testing Point 2 = 0 ​
+All connected to my booster, okay let's check what's powering my booster​
+Charging IC: ​
+battery pins are are 0.895V so that's good​
+-> Switch reads 0.865V -> leads on​
+Booster IC = 0 on all pins​
+Booster IC is friend or there's solder bridging that I can't see​
+​
 
-
-# RESULTS
+## RESULTS
 The LTC3440 booster is entirely defunct and as a result any part of the circuit that leads from the LTC3440 is dead. The LTC4052 battery charger functions as intended and can easily be wired straight to the USB to work, but then it loses out on efficiency as it is not being boosted by the LTC3440.
 
-# FUTURE CONSIDERATIONS
+## FUTURE CONSIDERATIONS
 For future iterations for the project I think these considerations would improve the project:
 * The 1N4007 diode is actually not needed since the LTC4052 IC feature reverse current protection
 * Add a USB port for the PCB to charge from an outside source such as a wall outlet. Extra functionality is never a bad thing.
