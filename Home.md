@@ -59,7 +59,7 @@ I followed the circuit designs I showcased earlier for my battery charger and vo
 
 ![BD for Solar Panel Proj](https://user-images.githubusercontent.com/49416883/84363872-2f8ca280-ab84-11ea-90f4-2f381a409dec.png)
 
-I made a mistake however with my design of the schematic. I somehow forgot to add in a second USB port to add another charging option for the device aside from the solar panel. 
+However, I made a mistake with my design of the schematic. I somehow forgot to add in a second USB port to add another charging option for the device aside from the solar panel. 
 
 ### Schematic of the Circuit
 
